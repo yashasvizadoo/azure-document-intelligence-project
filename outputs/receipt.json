@@ -1,0 +1,58 @@
+{
+    "file": "receipt.png",
+    "model": "prebuilt-receipt",
+    "summary": {
+        "Vendor": null,
+        "Invoice Number": null,
+        "Invoice Date": null,
+        "Total": null
+    },
+    "fields": {
+        "CountryRegion": {
+            "value": "N/A",
+            "confidence": 0.995
+        },
+        "Items": {
+            "value": "N/A",
+            "confidence": "N/A"
+        },
+        "MerchantAddress": {
+            "value": "123 Main Street\nRedmond, WA 98052",
+            "confidence": 0.991
+        },
+        "MerchantName": {
+            "value": "Contoso",
+            "confidence": 0.987
+        },
+        "MerchantPhoneNumber": {
+            "value": "987-654-3210",
+            "confidence": 0.995
+        },
+        "ReceiptType": {
+            "value": "N/A",
+            "confidence": 0.974
+        },
+        "Subtotal": {
+            "value": "$2,297.97",
+            "confidence": 0.995
+        },
+        "Total": {
+            "value": "$2,516.28",
+            "confidence": 0.989
+        },
+        "TotalTax": {
+            "value": "$218.31",
+            "confidence": 0.995
+        },
+        "TransactionDate": {
+            "value": "6/10/2019",
+            "confidence": 0.995
+        },
+        "TransactionTime": {
+            "value": "13:59",
+            "confidence": 0.995
+        }
+    },
+    "tables": [],
+    "document_text": "Contoso\n123 Main Street\nRedmond, WA 98052\n987-654-3210\n6/10/2019 13:59\nSales Associate: Paul\n2 Surface Pro 6\n$1,998.00\n3 Surface Pen\n$299.97\nSub-Total\n$2,297.97\nTax\n$218.31\nTotal\n$2,516.28"
+}

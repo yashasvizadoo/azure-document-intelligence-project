@@ -1,0 +1,198 @@
+{
+    "file": "barcodes.jpg",
+    "model": "prebuilt-layout",
+    "summary": {
+        "Vendor": null,
+        "Invoice Number": null,
+        "Invoice Date": null,
+        "Total": null
+    },
+    "fields": {},
+    "tables": [
+        [
+            {
+                "row": 0,
+                "column": 0,
+                "text": "QUANTITY"
+            },
+            {
+                "row": 0,
+                "column": 1,
+                "text": "DESCRIPTION"
+            },
+            {
+                "row": 0,
+                "column": 2,
+                "text": "UNIT PRICE"
+            },
+            {
+                "row": 0,
+                "column": 3,
+                "text": "TOTAL"
+            },
+            {
+                "row": 1,
+                "column": 0,
+                "text": "1 TB"
+            },
+            {
+                "row": 1,
+                "column": 1,
+                "text": "Cloud service"
+            },
+            {
+                "row": 1,
+                "column": 2,
+                "text": "99.99"
+            },
+            {
+                "row": 1,
+                "column": 3,
+                "text": "99.99"
+            },
+            {
+                "row": 2,
+                "column": 0,
+                "text": "1TB"
+            },
+            {
+                "row": 2,
+                "column": 1,
+                "text": "0 12345 67890 5"
+            },
+            {
+                "row": 2,
+                "column": 2,
+                "text": "10.00"
+            },
+            {
+                "row": 2,
+                "column": 3,
+                "text": "10.00"
+            },
+            {
+                "row": 3,
+                "column": 0,
+                "text": ""
+            },
+            {
+                "row": 3,
+                "column": 1,
+                "text": ""
+            },
+            {
+                "row": 3,
+                "column": 2,
+                "text": ""
+            },
+            {
+                "row": 3,
+                "column": 3,
+                "text": ""
+            },
+            {
+                "row": 4,
+                "column": 0,
+                "text": ""
+            },
+            {
+                "row": 4,
+                "column": 1,
+                "text": ""
+            },
+            {
+                "row": 4,
+                "column": 2,
+                "text": ""
+            },
+            {
+                "row": 4,
+                "column": 3,
+                "text": ""
+            },
+            {
+                "row": 5,
+                "column": 0,
+                "text": ""
+            },
+            {
+                "row": 5,
+                "column": 1,
+                "text": ""
+            },
+            {
+                "row": 5,
+                "column": 2,
+                "text": ""
+            },
+            {
+                "row": 5,
+                "column": 3,
+                "text": ""
+            },
+            {
+                "row": 6,
+                "column": 0,
+                "text": ""
+            },
+            {
+                "row": 6,
+                "column": 1,
+                "text": ""
+            },
+            {
+                "row": 6,
+                "column": 2,
+                "text": ""
+            },
+            {
+                "row": 6,
+                "column": 3,
+                "text": ""
+            }
+        ],
+        [
+            {
+                "row": 0,
+                "column": 0,
+                "text": "Subtotal"
+            },
+            {
+                "row": 0,
+                "column": 1,
+                "text": "109.99"
+            },
+            {
+                "row": 1,
+                "column": 0,
+                "text": "Sales tax"
+            },
+            {
+                "row": 1,
+                "column": 1,
+                "text": "4.99"
+            },
+            {
+                "row": 2,
+                "column": 0,
+                "text": "Shipping and handling"
+            },
+            {
+                "row": 2,
+                "column": 1,
+                "text": "0.00"
+            },
+            {
+                "row": 3,
+                "column": 0,
+                "text": "TOTAL DUE"
+            },
+            {
+                "row": 3,
+                "column": 1,
+                "text": "114.98"
+            }
+        ]
+    ],
+    "document_text": "INVOICE\n333 3rd Ave Seattle, WA 12345 Phone: 123-456-7890\nPURCHASED BY: Liane Cormier The Social Strategists 4321 Maplewood Ave Nashville, TN 54321\nPhone: 111-222-3333\nINVOICE # 100\nDATE: 1/30/23\nSHIP TO: Liane Cormier The Social Strategists 4321 Maplewood Ave Nashville, TN 54321\nPhone: 111-222-3333\nCOMMENTS OR SPECIAL INSTRUCTIONS: Due upon receipt\nQUANTITY\nDESCRIPTION\nUNIT PRICE\nTOTAL\n1 TB\nCloud service\n99.99\n99.99\n1TB\n0 12345 67890 5\n10.00\n10.00\nSubtotal\n109.99\nSales tax\n4.99\nShipping and handling\n0.00\nTOTAL DUE\n114.98"
+}

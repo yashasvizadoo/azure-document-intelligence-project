@@ -1,0 +1,299 @@
+{
+    "file": "w2.png",
+    "model": "prebuilt-layout",
+    "summary": {
+        "Vendor": null,
+        "Invoice Number": null,
+        "Invoice Date": null,
+        "Total": null
+    },
+    "fields": {},
+    "tables": [
+        [
+            {
+                "row": 0,
+                "column": 0,
+                "text": "Copy 2 -- To Be Filed with Employee's State, City, or Local Income Tax Return."
+            },
+            {
+                "row": 0,
+                "column": 2,
+                "text": "OMB NO. 1545-0008"
+            },
+            {
+                "row": 1,
+                "column": 0,
+                "text": "a. Employee's Soc Sec No"
+            },
+            {
+                "row": 1,
+                "column": 1,
+                "text": "1 Wages, tips, other comp."
+            },
+            {
+                "row": 1,
+                "column": 2,
+                "text": "2 Federal Income tax withheld"
+            },
+            {
+                "row": 2,
+                "column": 0,
+                "text": "123-45-6789"
+            },
+            {
+                "row": 2,
+                "column": 1,
+                "text": "37160.56"
+            },
+            {
+                "row": 2,
+                "column": 2,
+                "text": "3894.54"
+            },
+            {
+                "row": 3,
+                "column": 0,
+                "text": ""
+            },
+            {
+                "row": 3,
+                "column": 1,
+                "text": "3 Social security wages\n37160.56"
+            },
+            {
+                "row": 3,
+                "column": 2,
+                "text": "A\nSocial security tax withheld"
+            },
+            {
+                "row": 4,
+                "column": 0,
+                "text": "b. Employer ID number (EIN)"
+            },
+            {
+                "row": 4,
+                "column": 2,
+                "text": "2303.95"
+            },
+            {
+                "row": 5,
+                "column": 0,
+                "text": ""
+            },
+            {
+                "row": 5,
+                "column": 1,
+                "text": "5 Medicare wages and tips 37160.56"
+            },
+            {
+                "row": 5,
+                "column": 2,
+                "text": "6 Medicare tax withheld 538.83"
+            },
+            {
+                "row": 6,
+                "column": 0,
+                "text": "98-7654321"
+            }
+        ],
+        [
+            {
+                "row": 0,
+                "column": 0,
+                "text": "7 Social security tips"
+            },
+            {
+                "row": 0,
+                "column": 1,
+                "text": "8 Allocated tips"
+            },
+            {
+                "row": 0,
+                "column": 2,
+                "text": ""
+            },
+            {
+                "row": 0,
+                "column": 3,
+                "text": "9"
+            },
+            {
+                "row": 1,
+                "column": 0,
+                "text": "302.30"
+            },
+            {
+                "row": 1,
+                "column": 1,
+                "text": ""
+            },
+            {
+                "row": 1,
+                "column": 2,
+                "text": "874.20"
+            },
+            {
+                "row": 1,
+                "column": 3,
+                "text": ""
+            },
+            {
+                "row": 2,
+                "column": 0,
+                "text": "10 Dependent care benefits"
+            },
+            {
+                "row": 2,
+                "column": 1,
+                "text": "11 Nonqualified plans"
+            },
+            {
+                "row": 2,
+                "column": 2,
+                "text": ""
+            },
+            {
+                "row": 2,
+                "column": 3,
+                "text": "12a Code See inst. for box 12"
+            },
+            {
+                "row": 3,
+                "column": 0,
+                "text": "9873.20"
+            },
+            {
+                "row": 3,
+                "column": 1,
+                "text": ""
+            },
+            {
+                "row": 3,
+                "column": 2,
+                "text": "653.21"
+            },
+            {
+                "row": 3,
+                "column": 3,
+                "text": "DD 6939.68"
+            }
+        ],
+        [
+            {
+                "row": 0,
+                "column": 0,
+                "text": "12b Code F"
+            },
+            {
+                "row": 0,
+                "column": 1,
+                "text": "5432.00"
+            },
+            {
+                "row": 1,
+                "column": 0,
+                "text": "12c Code D\n:unselected:"
+            },
+            {
+                "row": 1,
+                "column": 1,
+                "text": "876.30"
+            },
+            {
+                "row": 2,
+                "column": 0,
+                "text": "12d Code C\n:unselected:"
+            },
+            {
+                "row": 2,
+                "column": 1,
+                "text": "123.30"
+            }
+        ],
+        [
+            {
+                "row": 0,
+                "column": 0,
+                "text": "PA"
+            },
+            {
+                "row": 0,
+                "column": 1,
+                "text": "87654321"
+            },
+            {
+                "row": 0,
+                "column": 2,
+                "text": "37160.56"
+            },
+            {
+                "row": 0,
+                "column": 3,
+                "text": "1135.65"
+            },
+            {
+                "row": 1,
+                "column": 0,
+                "text": "WA 112345678 15 State Employer's state ID number"
+            },
+            {
+                "row": 1,
+                "column": 2,
+                "text": "9631.20 16 State waces, tips, etc."
+            },
+            {
+                "row": 1,
+                "column": 3,
+                "text": "1032.30 17 State income tax"
+            }
+        ],
+        [
+            {
+                "row": 0,
+                "column": 0,
+                "text": "18 Local wages, tips, etc."
+            },
+            {
+                "row": 0,
+                "column": 1,
+                "text": "19 Local income tax"
+            },
+            {
+                "row": 0,
+                "column": 2,
+                "text": "20 Locality name"
+            },
+            {
+                "row": 1,
+                "column": 0,
+                "text": "37160.56"
+            },
+            {
+                "row": 1,
+                "column": 1,
+                "text": "51.00"
+            },
+            {
+                "row": 1,
+                "column": 2,
+                "text": "Cmberland Vly/Mddl"
+            },
+            {
+                "row": 2,
+                "column": 0,
+                "text": "37160.56"
+            },
+            {
+                "row": 2,
+                "column": 1,
+                "text": "594.54"
+            },
+            {
+                "row": 2,
+                "column": 2,
+                "text": "E.Pennsboro/E.Pnns"
+            }
+        ]
+    ],
+    "document_text": "Copy 2 -- To Be Filed with Employee's State, City, or Local Income Tax Return.\nOMB NO. 1545-0008\na. Employee's Soc Sec No\n1 Wages, tips, other comp.\n2 Federal Income tax withheld\n123-45-6789\n37160.56\n3894.54\n3 Social security wages\nA\n37160.56\nSocial security tax withheld\nb. Employer ID number (EIN)\n2303.95\n5 Medicare wages and tips 37160.56\n6 Medicare tax withheld 538.83\n98-7654321\nc Employer's name, address and ZIP code\nCONTOSO LTD\n123 MICROSOFT WAY\nREDMOND, WA 98765\nd Control Number\n000086242\nle Employee's name, address, and ZIP code\nANGEL BROWN\n4567 MAIN STREET\nBUFFALO, WA 12345\n7 Social security tips\n8 Allocated tips\n9\n302.30\n874.20\n10 Dependent care benefits\n11 Nonqualified plans\n12a Code See inst. for box 12\n9873.20\n653.21\nDD 6939.68 :selected: 13 Statutory employee :selected: Retirement plan\n14 Other\nDISINS\n170.85 :selected: Third-party sick pay\n12b Code F\n5432.00\n12c Code D\n876.30\n12d Code C\n123.30\nPA\n87654321\n37160.56\n1135.65\nWA 112345678 15 State Employer's state ID number\n9631.20 16 State waces, tips, etc.\n1032.30 17 State income tax\n18 Local wages, tips, etc.\n19 Local income tax\n20 Locality name\n37160.56\n51.00\nCmberland Vly/Mddl\n37160.56\n594.54\nE.Pennsboro/E.Pnns\nForm W-2 Wage and Tax Statement\n2018\nDept. of Treasury -- IRS :unselected: :unselected:"
+}

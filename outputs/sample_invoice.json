@@ -1,0 +1,303 @@
+{
+    "file": "sample_invoice.jpg",
+    "model": "prebuilt-invoice",
+    "summary": {
+        "Vendor": "CONTOSO LTD.",
+        "Invoice Number": "INV-100",
+        "Invoice Date": "11/15/2019",
+        "Total": "$110.00"
+    },
+    "fields": {
+        "AmountDue": {
+            "value": "$610.00",
+            "confidence": 0.947
+        },
+        "BillingAddress": {
+            "value": "123 Bill St,\nRedmond WA, 98052",
+            "confidence": 0.888
+        },
+        "BillingAddressRecipient": {
+            "value": "Microsoft Finance",
+            "confidence": 0.938
+        },
+        "CustomerAddress": {
+            "value": "123 Other St,\nRedmond WA, 98052",
+            "confidence": 0.889
+        },
+        "CustomerAddressRecipient": {
+            "value": "Microsoft Corp",
+            "confidence": 0.938
+        },
+        "CustomerId": {
+            "value": "CID-12345",
+            "confidence": 0.938
+        },
+        "CustomerName": {
+            "value": "MICROSOFT CORPORATION",
+            "confidence": 0.916
+        },
+        "DueDate": {
+            "value": "12/15/2019",
+            "confidence": 0.968
+        },
+        "InvoiceDate": {
+            "value": "11/15/2019",
+            "confidence": 0.968
+        },
+        "InvoiceId": {
+            "value": "INV-100",
+            "confidence": 0.968
+        },
+        "InvoiceTotal": {
+            "value": "$110.00",
+            "confidence": 0.967
+        },
+        "Items": {
+            "value": "N/A",
+            "confidence": "N/A"
+        },
+        "PreviousUnpaidBalance": {
+            "value": "$500.00",
+            "confidence": 0.963
+        },
+        "PurchaseOrder": {
+            "value": "PO-3333",
+            "confidence": 0.965
+        },
+        "RemittanceAddress": {
+            "value": "123 Remit St\nNew York, NY, 10001",
+            "confidence": 0.887
+        },
+        "RemittanceAddressRecipient": {
+            "value": "Contoso Billing",
+            "confidence": 0.938
+        },
+        "ServiceAddress": {
+            "value": "123 Service St,\nRedmond WA, 98052",
+            "confidence": 0.89
+        },
+        "ServiceAddressRecipient": {
+            "value": "Microsoft Services",
+            "confidence": 0.937
+        },
+        "ServiceEndDate": {
+            "value": "11/14/2019",
+            "confidence": 0.966
+        },
+        "ServiceStartDate": {
+            "value": "10/14/2019",
+            "confidence": 0.967
+        },
+        "ShippingAddress": {
+            "value": "123 Ship St,\nRedmond WA, 98052",
+            "confidence": 0.889
+        },
+        "ShippingAddressRecipient": {
+            "value": "Microsoft Delivery",
+            "confidence": 0.938
+        },
+        "SubTotal": {
+            "value": "$100.00",
+            "confidence": 0.968
+        },
+        "TaxDetails": {
+            "value": "N/A",
+            "confidence": "N/A"
+        },
+        "TotalTax": {
+            "value": "$10.00",
+            "confidence": 0.967
+        },
+        "VendorAddress": {
+            "value": "123 456th St\nNew York, NY, 10001",
+            "confidence": 0.887
+        },
+        "VendorAddressRecipient": {
+            "value": "Contoso Headquarters",
+            "confidence": 0.938
+        },
+        "VendorName": {
+            "value": "CONTOSO LTD.",
+            "confidence": 0.938
+        }
+    },
+    "tables": [
+        [
+            {
+                "row": 0,
+                "column": 0,
+                "text": "SALESPERSON"
+            },
+            {
+                "row": 0,
+                "column": 1,
+                "text": "P.O. NUMBER"
+            },
+            {
+                "row": 0,
+                "column": 2,
+                "text": "REQUISITIONER"
+            },
+            {
+                "row": 0,
+                "column": 3,
+                "text": "SHIPPED VIA"
+            },
+            {
+                "row": 0,
+                "column": 4,
+                "text": "F.O.B. POINT"
+            },
+            {
+                "row": 0,
+                "column": 5,
+                "text": "TERMS"
+            },
+            {
+                "row": 1,
+                "column": 0,
+                "text": ""
+            },
+            {
+                "row": 1,
+                "column": 1,
+                "text": "PO-3333"
+            },
+            {
+                "row": 1,
+                "column": 2,
+                "text": ""
+            },
+            {
+                "row": 1,
+                "column": 3,
+                "text": ""
+            },
+            {
+                "row": 1,
+                "column": 4,
+                "text": ""
+            },
+            {
+                "row": 1,
+                "column": 5,
+                "text": ""
+            }
+        ],
+        [
+            {
+                "row": 0,
+                "column": 0,
+                "text": "QUANTITY"
+            },
+            {
+                "row": 0,
+                "column": 1,
+                "text": "DESCRIPTION"
+            },
+            {
+                "row": 0,
+                "column": 2,
+                "text": "UNIT PRICE"
+            },
+            {
+                "row": 0,
+                "column": 3,
+                "text": "TOTAL"
+            },
+            {
+                "row": 1,
+                "column": 0,
+                "text": "1"
+            },
+            {
+                "row": 1,
+                "column": 1,
+                "text": "Consulting service"
+            },
+            {
+                "row": 1,
+                "column": 2,
+                "text": "1"
+            },
+            {
+                "row": 1,
+                "column": 3,
+                "text": "$100.00"
+            },
+            {
+                "row": 2,
+                "column": 0,
+                "text": ""
+            },
+            {
+                "row": 2,
+                "column": 1,
+                "text": ""
+            },
+            {
+                "row": 2,
+                "column": 2,
+                "text": ""
+            },
+            {
+                "row": 2,
+                "column": 3,
+                "text": ""
+            }
+        ],
+        [
+            {
+                "row": 0,
+                "column": 0,
+                "text": "SUBTOTAL"
+            },
+            {
+                "row": 0,
+                "column": 1,
+                "text": "$100.00"
+            },
+            {
+                "row": 1,
+                "column": 0,
+                "text": "SALES TAX"
+            },
+            {
+                "row": 1,
+                "column": 1,
+                "text": "$10.00"
+            },
+            {
+                "row": 2,
+                "column": 0,
+                "text": "TOTAL"
+            },
+            {
+                "row": 2,
+                "column": 1,
+                "text": "$110.00"
+            },
+            {
+                "row": 3,
+                "column": 0,
+                "text": "PREVIOUS UNPAID BALANCE"
+            },
+            {
+                "row": 3,
+                "column": 1,
+                "text": "$500.00"
+            },
+            {
+                "row": 4,
+                "column": 0,
+                "text": "TOTAL DUE"
+            },
+            {
+                "row": 4,
+                "column": 1,
+                "text": "$610.00"
+            }
+        ]
+    ],
+    "document_text": "CONTOSO LTD.\nINVOICE\nContoso Headquarters\nINVOICE: INV-100\n123 456th St\nINVOICE DATE: 11/15/2019\nNew York, NY, 10001\nDUE DATE: 12/15/2019\nCUSTOMER NAME: MICROSOFT CORPORATION\nSERVICE PERIOD: 10/14/2019 - 11/14/2019\nCUSTOMER ID: CID-12345\nMicrosoft Corp\n123 Other St,\nRedmond WA, 98052\nBILL TO:\nSHIP TO:\nSERVICE ADDRESS:\nMicrosoft Finance\nMicrosoft Delivery\nMicrosoft Services\n123 Bill St,\n123 Ship St,\n123 Service St,\nRedmond WA, 98052\nRedmond WA, 98052\nRedmond WA, 98052\nSALESPERSON\nP.O. NUMBER\nREQUISITIONER\nSHIPPED VIA\nF.O.B. POINT\nTERMS\nPO-3333\nQUANTITY\nDESCRIPTION\nUNIT PRICE\nTOTAL\n1\nConsulting service\n1\n$100.00\nSUBTOTAL\n$100.00\nSALES TAX\n$10.00\nTOTAL\n$110.00\nPREVIOUS UNPAID BALANCE\n$500.00\nTOTAL DUE\n$610.00\nTHANK YOU FOR YOUR BUSINESS!\nREMIT TO:\nContoso Billing\n123 Remit St\nNew York, NY, 10001"
+}
